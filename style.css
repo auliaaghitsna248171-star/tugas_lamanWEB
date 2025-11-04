@@ -1,0 +1,188 @@
+body {
+  background-color: #f9f9f9;
+  font-family: Arial, sans-serif;
+}
+
+.container_besar {
+  width: 360px;
+  margin: 80px auto;
+  padding: 30px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+/*header*/
+.header {
+  text-align: center;
+}
+
+.header h1 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.daftar {
+  font-size: 14px;
+  color:black;
+  text-decoration: none;
+}
+
+.daftar a {
+  text-decoration: none;
+  color: #000;
+  font-size: 14px;
+}
+/*navbar*/
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  margin-bottom: 15px;
+}
+/*tombol google wak*/
+.google {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  text-align: center;
+  padding: 8px 0;
+  background-color: #fff;
+  text-decoration: none;
+  color: #000;
+  font-size: 14px;
+}
+
+.google img {
+  width: 20px;
+  margin-right: 5px;
+  border-radius: 3px;
+}
+
+/*tombol apple*/
+.apple {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  text-align: center;
+  padding: 8px 0;
+  background-color: #fff;
+  text-decoration: none;
+  color: #000;
+  font-size: 14px;
+}
+
+.apple img {
+  width: 18px;
+  margin-right: 5px;
+  border-radius: 3px;
+}
+/*isi*/
+.isi {
+  margin-top: 10px;
+}
+/*eh mail =)*/
+.email {
+  margin-bottom: 15px;
+}
+
+.email span {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.email-box {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/*pw*/
+.pw {
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.tulisan span {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.password {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.tulisan {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tulisan a {
+  font-size: 13px;
+  text-decoration: none;
+  color: #007bff;
+}
+
+/*mata*/
+i{
+  position: absolute;
+  bottom: 27px;
+  left: 350px;
+}
+
+/*rengmember*/
+.remember {
+  margin: 10px 0 20px 0;
+}
+
+.remember label {
+  font-size: 14px;
+} 
+
+/*tombol biru*/
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #005dc1;
+}
+/*or*/
+.or {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 15px 0;
+}
+
+.or hr {
+  width: 40%;
+  height: 1px;
+  background-color: #ccc;
+  border: none;
+}
+
+.or p {
+  margin: 0 10px;
+  color: #777;
+  font-size: 13px;
+}
